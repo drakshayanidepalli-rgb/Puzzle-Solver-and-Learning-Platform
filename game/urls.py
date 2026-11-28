@@ -1,0 +1,3 @@
+from django.urls import path
+from . import views
+urlpatterns=[path('dashboard/',views.dashboard,name='dashboard'),path('levels/',views.levels,name='levels'),path('game/<int:level_id>/',views.game_page,name='game'),path('game/<int:level_id>/complete/',views.complete,name='complete_game'),path('progress/',views.progress,name='progress'),path('history/',views.history,name='history'),path('admin/dashboard/',views.admin_dashboard,name='admin_dashboard'),path('admin/players/',views.admin_players,name='admin_players'),path('admin/results/',views.admin_results,name='admin_results'),path('admin/levels/',views.admin_levels,name='admin_levels'),path('admin/levels/<int:level_id>/toggle/',views.toggle,name='toggle_level')]
